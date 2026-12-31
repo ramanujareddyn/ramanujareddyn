@@ -26,11 +26,11 @@ I'm a final-year B.Tech student specializing in Artificial Intelligence and Mach
 
 | Project | What it does | Focus |
 | :--- | :--- | :--- |
-| [**ResolveAI**](https://github.com/ramanujareddyn/ResolveAI) | LLM-powered investigation prototype with local model inference. | Python · FastAPI · Ollama |
-| [**MediIntel-AI**](https://github.com/ramanujareddyn/MediIntel-AI) | Clinical decision-support prototype that combines medical report processing, ML-based risk estimation, and explainability. | OCR · ML · SHAP · RAG |
+| [**ResolveAI**](https://github.com/ramanujareddyn/ResolveAI) | LLM-powered incident investigation with local inference, structured outputs and evidence verification. | Python · FastAPI · Ollama |
+| [**MediIntel-AI**](https://github.com/ramanujareddyn/MediIntel-AI) | Clinical decision-support project overview; source code not yet published. | OCR · ML · SHAP · RAG |
 | [**Tokenizer**](https://github.com/ramanujareddyn/Tokenizer) | Interactive tokenization service for understanding how text is split into tokens. | FastAPI · React · TypeScript · tiktoken |
 | [**Retinal Disease Detection**](https://github.com/ramanujareddyn/Retinal-Diseases-using-Deep-neural-Network) | Deep learning project exploring retinal disease classification. | Python · Deep Learning · Computer Vision |
-| [**Sales Inbox Router**](https://github.com/ramanujareddyn/Sales-inbox-router) | Python project focused on routing sales-inbox messages. | Automation · Python |
+| [**Sales Inbox Router**](https://github.com/ramanujareddyn/Sales-inbox-router) | B2B inbox automation that filters irrelevant messages and routes actionable emails into assigned tasks. | Automation · FastAPI |
 | [**Portfolio**](https://github.com/ramanujareddyn/Portfolio) | My projects, technical background, and experience. | Web Development |
 
 ## Technical skills
